@@ -91,9 +91,9 @@ fetch  ->  transform  ->  validate  ->  analyse
 | Check | Result |
 |---|---|
 | Expected half-hours (366 days × 48, leap year) | 17,568 |
-| Rows after cleaning + missing periods | 17,545 + 23 = 17,568 (reconciles exactly) |
+| Rows after cleaning + missing periods | 17,546 + 22 = 17,568 (reconciles exactly) |
 | Duplicate boundary rows dropped | 52 (one per boundary between 53 weekly requests) |
-| Missing half-hours | 23 (22 in the June outage, 1 at the year end, since fixed) |
+| Missing half-hours | 22, all in one outage on 11–12 June (the first run also missed 1 at the year end; fixed, see above) |
 | Values outside 0–100 % / bad totals / missing fuel values | 0 / 0 / 0 |
 
 ## Limitations
