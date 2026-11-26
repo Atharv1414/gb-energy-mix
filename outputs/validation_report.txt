@@ -1,0 +1,11 @@
+Validation report
+=================
+Half-hourly rows:                17546
+Duplicate boundary rows dropped: 52
+Missing half-hour periods:       22
+Missing fuel values:             0
+Values outside 0-100 %:          0
+Periods not summing to 100 +/- 1.0 %: 0
+Largest gaps (start, end, missing periods):
+  2024-06-11 23:00:00+00:00 -> 2024-06-12 10:30:00+00:00  (22)
+Status: PASS
